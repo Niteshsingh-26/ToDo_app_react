@@ -1,0 +1,14 @@
+.todoHeading {
+  font-weight: 700;
+  font-size: 45px;
+  margin: 10px;
+  margin-bottom: 20px;
+}
+.itemsContainer {
+  text-align: left;
+}
+.welcome {
+  font-size: 30px;
+  margin-top: 50px;
+  font-weight: 600;
+}
